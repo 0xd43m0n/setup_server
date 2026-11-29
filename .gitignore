@@ -1,0 +1,19 @@
+# Segredos e material gerado em servidores: nunca versionar
+*.key
+*.pem
+*.pub
+*.psk
+*.env
+.env*
+wg0.conf
+clients/
+gateway.conf
+
+# Backups, logs e temporários
+*.orig
+*.bak
+*.log
+*.tar.gz
+*~
+*.swp
+.DS_Store
